@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+outputs/*.gpkg
+outputs/*.geojson
+data/ouaga_raw/

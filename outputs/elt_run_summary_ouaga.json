@@ -1,0 +1,55 @@
+{
+  "preset": "ouaga",
+  "batch_id": "elt_20261211_235518",
+  "db": "C:\\Users\\lompo\\Documents\\Projet par défaut\\elt-geomatique\\elt_ouaga.duckdb",
+  "raw_counts": {
+    "bfa_admin2": 47,
+    "bfa_admin3": 351,
+    "bfa_roads": 260580,
+    "bfa_buildings": 1058523
+  },
+  "mart_counts": {
+    "mart_admin2_ouaga": 4,
+    "mart_admin3_ouaga": 12,
+    "mart_routes_longueur_par_classe_ouaga": 22,
+    "mart_batiments_par_commune": 12,
+    "mart_batiments_ouaga": 381591,
+    "dq_report": 4
+  },
+  "dq_report": [
+    [
+      "admin2_ouaga",
+      4,
+      0,
+      0,
+      "geometries invalides restantes"
+    ],
+    [
+      "admin3_ouaga",
+      12,
+      0,
+      0,
+      "geometries invalides restantes"
+    ],
+    [
+      "roads_ouaga",
+      74177,
+      0,
+      0,
+      "geometries invalides restantes"
+    ],
+    [
+      "buildings_sans_commune",
+      381591,
+      0,
+      0,
+      "batiments hors des communes admin3 du perimetre"
+    ]
+  ],
+  "exports": {
+    "batiments_ouaga": "C:\\Users\\lompo\\Documents\\Projet par défaut\\elt-geomatique\\outputs\\batiments_ouaga.geojson",
+    "routes_ouaga": "C:\\Users\\lompo\\Documents\\Projet par défaut\\elt-geomatique\\outputs\\routes_ouaga.geojson",
+    "communes_ouaga": "C:\\Users\\lompo\\Documents\\Projet par défaut\\elt-geomatique\\outputs\\communes_ouaga.geojson"
+  },
+  "elapsed_s": 137.0
+}
